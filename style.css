@@ -1,0 +1,52 @@
+/*Padrao*/
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    
+}
+body{
+    backdrop-filter: blur(10px);
+    background-image: 
+    url(https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cGFwZWwlMjBkZSUyMHBhcmVkZSUyMGNpZGFkZXxlbnwwfHwwfHx8MA%3D%3D);
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: bisque;
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.9);
+}
+h1{
+    color: black;
+    text-align: center;
+    margin-bottom: 10px;
+}
+form{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+button{
+    background-color: blue;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    width: 100px;
+    height: 20px;
+}
+button:hover{
+    background-color: rgb(0, 0, 168);
+}
+button:active{
+    transform: scale(0.95);
+}
+#input-cep{
+    border: none;
+    border-bottom: 1px solid black;
+    width: 200px;
+}
